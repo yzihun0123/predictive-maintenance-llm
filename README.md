@@ -2,7 +2,7 @@
 
 작업자가 설비 상태를 말로 물으면, LLM이 학습된 고장 예측 모델(ML/DL)을 직접 호출해서 판정 근거와 조치를 답하는 Streamlit 서비스입니다.
 
-- 시연: `https://(배포 후 주소 입력).streamlit.app`
+- 시연: https://predictive-maintenance-yz01234.streamlit.app
 - 과제: 딥러닝 + LLM 서비스 모델 (개인)
 
 ![정비 상담 화면](docs/chat.jpg)
